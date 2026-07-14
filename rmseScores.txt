@@ -1,0 +1,8 @@
+Decision tree : mean: 4.208152611796486
+                std: 0.8736961076446075
+
+Linear Regression : mean: 5.030437102767305
+                    std: 1.0607661158294832
+
+Random Forest Regressor: mean: 3.3014012661920455
+                         std: 0.7097021707096203
